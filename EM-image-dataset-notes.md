@@ -1,5 +1,17 @@
 ## General
-The sample was cut into 7010 serial sections, each around 45nm in thickness. These were imaged with an electron microscope at a lateral resolution of about 4nm. The size of each voxel is therefore about 4nm x 4nm x 45nm.
+* The sample was cut into 7010 serial sections, each around 45nm in thickness, and collected onto GridTape.
+* These sections were imaged with a GridTape-compatible transmission electron microscope at a lateral resolution of about 4nm. The size of each voxel is therefore about 4nm x 4nm x 45nm.
+
+## Dataset size
+* Number of images
+  * 49.7 million images (each 2048x2048 pixels) were captured using the electron microscope.
+    * This total excludes a few million additional images that were captured during imaging runs that were not included in the final dataset.
+  * 28.8 million images (58% of the captured images) were used in the stitching process (the process of determining how the few thousand images for each section should be montaged).
+    * The other 42% of captured images were excluded for being outside the convex hull of the tissue – see red regions in example image below.
+  * 18.6 million images (37.5% of the captured images) were used for rendering the final dataset.
+    * The other 20.5% of the captured images were excluded for not containing tissue – see blue regions in the example image below.
+
+![autosf-render](https://user-images.githubusercontent.com/23616964/188310519-73dfe5b3-6c92-4bac-91ac-c6380d82cdaf.png)
 
 ## Missing data
 * 10 z indices (0.14%) have no data due to the section being lost
