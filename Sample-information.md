@@ -12,4 +12,11 @@
 - TODO more details
 
 ## Fixation, staining, and embedding protocol
-* Coming soon.
+- Coming soon.
+
+## X-ray scanning
+The resin-embedded nervous system sample was scanned on a Zeiss microCT X-ray scanner before serial sectioning. Below is a max intensity projection of the scan, oriented with the brain at the top and the ventral nerve cord at the bottom.
+
+<img alt="righty_microCT_inverted_mip_rotated81_cleaned" src=https://user-images.githubusercontent.com/23616964/190926530-699702b3-3beb-4b75-b2b2-397100254c34.png height=480>
+
+No obvious defects or damage could be seen in this sample from inspecting the X-ray scan. Critically, the neck connective appeared intact.
