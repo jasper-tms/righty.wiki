@@ -1,6 +1,9 @@
-## Calendar dates
+## Imaging timeline
 * The first images included in the dataset were acquired on August 10th, 2021.
 * The last images included in the dataset were acquired on March 29th, 2022.
+* Imaging spanned 7.5 calendar months, but 96.5% of the images were acquired during the 4 months of November 2021 to February 2022. (The remainder of the time was spent upgrading or fixing the microscope, either its hardware or the control software.)
+
+![righty_millions_of_images_per_day](https://user-images.githubusercontent.com/23616964/190912915-a28ec920-0d36-4678-a87c-d2b0dbcff426.png)
 
 ## Imaging hardware
 * Microscope: JEOL 1200 EX
