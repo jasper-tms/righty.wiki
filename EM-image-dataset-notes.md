@@ -1,6 +1,9 @@
 ## General
-* The sample was cut into 7010 serial sections, each around 45nm in thickness, and collected onto GridTape.
+* The sample (see [[Sample information]]) was cut into 7010 serial sections, each around 45nm in thickness, and collected onto GridTape.
 * These sections were imaged with a GridTape-compatible transmission electron microscope at a lateral resolution of about 4nm. The size of each voxel is therefore about 4nm x 4nm x 45nm.
+* The brain can be seen in z indices 0 through 6206.
+* The ventral nerve cord can be seen in z indices 1438 through 7009. (Peripheral nerves exiting the ventral nerve cord can be seen down to z index 640.)
+* The neck connective has less well defined start and end locations, but can be seen in z indices ~2350 through ~3280.
 
 
 ## Dataset size
