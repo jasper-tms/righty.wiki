@@ -1,6 +1,1 @@
-Welcome to the righty wiki!
-
-## Table of contents
-* [[Sample information]]
-* [[EM image dataset notes]]
-* [[Details on imaging]]
+Everything that used to be here has been moved to https://github.com/jasper-tms/the-BANC-fly-connectome/wiki
